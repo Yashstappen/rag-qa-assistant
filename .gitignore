@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Large binary/media files
+audios/
+videos/
+ffmpeg-master-latest-win64-gpl-shared/
+
+# Generated files
+embeddings.joblib
+jsons/
+newjsons/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Text outputs
+response.txt
+prompt.txt
+
+# Whisper
+whisper/
